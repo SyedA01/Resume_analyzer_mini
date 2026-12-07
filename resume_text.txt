@@ -1,0 +1,23 @@
+John Doe
+ Chennai, Tamil Nadu | +91 98765 43210 | john.doe@email.com
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+Professional Summary
+Motivated Computer Science graduate with skills in Python, SQL, Data Analysis, Machine Learning
+and data visualization. Passionate about building AI-driven solutions and solving business
+problems.
+Education
+B.Tech in Computer Science Engineering, XYZ Institute of Technology (2020-2024), CGPA: 8.5/10
+Technical Skills
+Python, SQL, Pandas, NumPy, Scikit-learn, Power BI, Streamlit, Flask, Git, GitHub, MySQL,
+PostgreSQL
+Projects
+Financial Analyst using GraphRAG; PDF Text Extraction Tool; Sales Data Dashboard
+Internship
+Data Analytics Intern at ABC Technologies. Worked on data cleaning, analysis, dashboards, and
+automation.
+Certifications
+Python for Data Science, Power BI Fundamentals, SQL for Data Analysis, Machine Learning with
+Python
+Soft Skills
+Problem Solving, Communication, Teamwork, Analytical Thinking
+
